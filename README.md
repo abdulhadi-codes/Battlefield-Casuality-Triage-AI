@@ -92,3 +92,6 @@ python ml/make_figures.py
 | Abdul Hadi | Team Lead |
 | Maaz Amaravati | Team Member |
 | Syed Reehan | Team Member |
+
+
+[Final review presentation](docs/presentation/Battlefield_Casualty_Triage_Final_Review.pdf)
