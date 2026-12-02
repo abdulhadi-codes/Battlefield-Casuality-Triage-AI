@@ -87,4 +87,8 @@ python ml/make_figures.py
 
 ## Authors
 
-Maaz Amaravati, Abdul Hadi and Syed Reehan. Guide: Mr. Aman Yadav.
+| Name | Role |
+| --- | --- |
+| Abdul Hadi | Team Lead |
+| Maaz Amaravati | Team Member |
+| Syed Reehan | Team Member |
