@@ -1,0 +1,44 @@
+Streaming 20 casualties, 40 ticks, seed 42
+
+tick  1/40  RED  5  YELLOW  0  GREEN 15  BLACK  0  rejected 0
+tick  2/40  RED  5  YELLOW  0  GREEN 15  BLACK  0  rejected 0
+tick  3/40  RED  5  YELLOW  0  GREEN 14  BLACK  0  rejected 1  -> C002[nan:heart_rate]
+tick  4/40  RED  5  YELLOW  0  GREEN 13  BLACK  0  rejected 2  -> C010[spike:temperature_c], C015[nan:respiratory_rate]
+tick  5/40  RED  4  YELLOW  0  GREEN 15  BLACK  0  rejected 1  -> C006[spike:systolic_bp]
+tick  6/40  RED  5  YELLOW  0  GREEN 13  BLACK  0  rejected 2  -> C002[dropout:systolic_bp], C020[dropout:spo2]
+tick  7/40  RED  4  YELLOW  0  GREEN 13  BLACK  0  rejected 3  -> C012[spike:systolic_bp], C013[spike:respiratory_rate], C016[dropout:diastolic_bp]
+tick  8/40  RED  4  YELLOW  0  GREEN 15  BLACK  0  rejected 1  -> C019[dropout:temperature_c]
+tick  9/40  RED  5  YELLOW  0  GREEN 14  BLACK  0  rejected 1  -> C004[dropout:diastolic_bp]
+tick 10/40  RED  5  YELLOW  0  GREEN 15  BLACK  0  rejected 0
+tick 11/40  RED  4  YELLOW  0  GREEN 14  BLACK  0  rejected 2  -> C017[spike:temperature_c], C019[spike:systolic_bp]
+tick 12/40  RED  5  YELLOW  0  GREEN 14  BLACK  0  rejected 1  -> C004[nan:heart_rate]
+tick 13/40  RED  8  YELLOW  0  GREEN 10  BLACK  0  rejected 2  -> C010[spike:heart_rate], C014[nan:spo2]
+tick 14/40  RED  9  YELLOW  0  GREEN 11  BLACK  0  rejected 0
+tick 15/40  RED  8  YELLOW  0  GREEN 10  BLACK  0  rejected 2  -> C005[spike:temperature_c], C008[nan:spo2]
+tick 16/40  RED  5  YELLOW  0  GREEN 11  BLACK  4  rejected 0
+tick 17/40  RED  5  YELLOW  0  GREEN 10  BLACK  4  rejected 1  -> C011[nan:heart_rate]
+tick 18/40  RED  4  YELLOW  0  GREEN 10  BLACK  4  rejected 2  -> C003[dropout:systolic_bp], C015[dropout:spo2]
+tick 19/40  RED  4  YELLOW  0  GREEN 11  BLACK  4  rejected 1  -> C003[dropout:systolic_bp]
+tick 20/40  RED  5  YELLOW  0  GREEN 10  BLACK  4  rejected 1  -> C009[spike:spo2]
+tick 21/40  RED  5  YELLOW  0  GREEN 10  BLACK  4  rejected 1  -> C018[dropout:systolic_bp]
+tick 22/40  RED  4  YELLOW  0  GREEN 10  BLACK  4  rejected 2  -> C002[spike:respiratory_rate], C003[dropout:heart_rate]
+tick 23/40  RED 10  YELLOW  0  GREEN  5  BLACK  4  rejected 1  -> C013[dropout:temperature_c]
+tick 24/40  RED 11  YELLOW  0  GREEN  5  BLACK  4  rejected 0
+tick 25/40  RED 11  YELLOW  0  GREEN  4  BLACK  4  rejected 1  -> C018[dropout:heart_rate]
+tick 26/40  RED 10  YELLOW  0  GREEN  5  BLACK  4  rejected 1  -> C019[spike:temperature_c]
+tick 27/40  RED 10  YELLOW  0  GREEN  5  BLACK  4  rejected 1  -> C020[dropout:respiratory_rate]
+tick 28/40  RED 10  YELLOW  0  GREEN  5  BLACK  4  rejected 1  -> C013[nan:spo2]
+tick 29/40  RED 10  YELLOW  0  GREEN  4  BLACK  4  rejected 2  -> C005[spike:diastolic_bp], C006[dropout:respiratory_rate]
+tick 30/40  RED 10  YELLOW  0  GREEN  4  BLACK  4  rejected 2  -> C011[dropout:systolic_bp], C015[dropout:temperature_c]
+tick 31/40  RED 11  YELLOW  0  GREEN  4  BLACK  4  rejected 1  -> C009[dropout:heart_rate]
+tick 32/40  RED 10  YELLOW  0  GREEN  5  BLACK  4  rejected 1  -> C006[nan:respiratory_rate]
+tick 33/40  RED 10  YELLOW  0  GREEN  5  BLACK  3  rejected 2  -> C001[spike:spo2], C019[dropout:systolic_bp]
+tick 34/40  RED 11  YELLOW  0  GREEN  4  BLACK  4  rejected 1  -> C011[nan:respiratory_rate]
+tick 35/40  RED  6  YELLOW  0  GREEN 10  BLACK  4  rejected 0
+tick 36/40  RED  6  YELLOW  0  GREEN 10  BLACK  4  rejected 0
+tick 37/40  RED  6  YELLOW  0  GREEN 10  BLACK  4  rejected 0
+tick 38/40  RED  6  YELLOW  0  GREEN 10  BLACK  4  rejected 0
+tick 39/40  RED  6  YELLOW  0  GREEN 10  BLACK  4  rejected 0
+tick 40/40  RED  6  YELLOW  0  GREEN  9  BLACK  4  rejected 1  -> C012[dropout:systolic_bp]
+
+Done.
