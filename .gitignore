@@ -30,4 +30,4 @@ git update-ref -d HEAD
 git reset
 git status
 report_documents/
-~$*
+~$*ml/artifacts/
