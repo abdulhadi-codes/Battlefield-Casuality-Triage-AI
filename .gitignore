@@ -1,0 +1,33 @@
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+shap
+joblib
+pytest
+fastapi
+uvicorn[standard]
+pydantic
+sqlalchemy
+httpx
+data/triage.db
+.venv/
+.venv312/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/triage.db
+*.db
+.env
+.dart_tool/
+flutter_app/build/
+.idea/
+.vscode/
+*.logreport_documents/
+~
+git update-ref -d HEAD
+git reset
+git status
+report_documents/
+~$*
